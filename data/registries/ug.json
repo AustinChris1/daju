@@ -5,7 +5,7 @@
     "url": "https://eemis.mglsd.go.ug/companies",
     "method": "api"
   },
-  "as_of": "2026-11-09",
+  "as_of": "2026-11-16",
   "count": 173,
   "entries": [
     {
@@ -1165,6 +1165,41 @@
     },
     {
       "id": "ug-0034",
+      "name": "PIC DIVERSE OPPORTUNITIES LTD",
+      "name_norm": "pic diverse opportunities ltd",
+      "status": "active",
+      "license_no": "E25030004",
+      "emails": [
+        "diverse.oportunities@gmail.com"
+      ],
+      "phones": [
+        "+256741961161"
+      ],
+      "website": null,
+      "domains": [
+        "gmail.com"
+      ],
+      "address": "P.O.BOX 105658 KAMPALA UGANDA, Kampala, Uganda",
+      "valid_from": "2025-03-06",
+      "valid_to": "2027-03-05",
+      "type": "private",
+      "cac_verified": null,
+      "raw": {
+        "eemis_id": "1075",
+        "list_status": "ACTIVE",
+        "list_location": "NSAMBYA ESTATE",
+        "list_dates": "06 Mar, 2025 - 05 Mar, 2027",
+        "detail_url": "https://eemis.mglsd.go.ug/companies/PICDIVERSEOPPORTUNITIESLTD_6933750",
+        "logo": "comp_1075_1657018030.jpg",
+        "detail": {
+          "start_date": "06 March 2025",
+          "expiry_date": "05 March 2027",
+          "status_badge": "ACTIVE"
+        }
+      }
+    },
+    {
+      "id": "ug-0035",
       "name": "ENVIRON PLUS UGANDA LIMITED",
       "name_norm": "environ plus uganda limited",
       "status": "active",
@@ -1199,7 +1234,7 @@
       }
     },
     {
-      "id": "ug-0035",
+      "id": "ug-0036",
       "name": "ULTIMATE LINK LTD",
       "name_norm": "ultimate link ltd",
       "status": "active",
@@ -1234,7 +1269,7 @@
       }
     },
     {
-      "id": "ug-0036",
+      "id": "ug-0037",
       "name": "ABSHIR COMPANY LTD",
       "name_norm": "abshir company ltd",
       "status": "active",
@@ -1269,7 +1304,7 @@
       }
     },
     {
-      "id": "ug-0037",
+      "id": "ug-0038",
       "name": "LEGACY RECRUITMENT AGENCY LTD",
       "name_norm": "legacy recruitment agency ltd",
       "status": "active",
@@ -1304,7 +1339,7 @@
       }
     },
     {
-      "id": "ug-0038",
+      "id": "ug-0039",
       "name": "LINFORD CONSULTANTS LTD",
       "name_norm": "linford consultants ltd",
       "status": "active",
@@ -1339,7 +1374,7 @@
       }
     },
     {
-      "id": "ug-0039",
+      "id": "ug-0040",
       "name": "DILIGENT OVERSEAS RECRUITMENT AGENCY LTD",
       "name_norm": "diligent overseas recruitment agency ltd",
       "status": "active",
@@ -1374,7 +1409,7 @@
       }
     },
     {
-      "id": "ug-0040",
+      "id": "ug-0041",
       "name": "ULTIMATE OPTIONS LIMITED",
       "name_norm": "ultimate options limited",
       "status": "active",
@@ -1409,7 +1444,7 @@
       }
     },
     {
-      "id": "ug-0041",
+      "id": "ug-0042",
       "name": "CARMEL EMPLOYMENT SERVICES (U) LIMITED",
       "name_norm": "carmel employment services u limited",
       "status": "active",
@@ -1444,7 +1479,7 @@
       }
     },
     {
-      "id": "ug-0042",
+      "id": "ug-0043",
       "name": "ABUU SHAGGAALA COMPANY LIMITED",
       "name_norm": "abuu shaggaala company limited",
       "status": "active",
@@ -1479,7 +1514,42 @@
       }
     },
     {
-      "id": "ug-0043",
+      "id": "ug-0044",
+      "name": "ALMALAK LASSY RECRUITMENT CONSULT LTD",
+      "name_norm": "almalak lassy recruitment consult ltd",
+      "status": "active",
+      "license_no": "E25020002",
+      "emails": [
+        "jobs@almalakug.com"
+      ],
+      "phones": [
+        "+256782986543"
+      ],
+      "website": null,
+      "domains": [
+        "almalakug.com"
+      ],
+      "address": "P.O Box, Kampala, Uganda",
+      "valid_from": "2025-02-11",
+      "valid_to": "2027-02-10",
+      "type": "private",
+      "cac_verified": null,
+      "raw": {
+        "eemis_id": "902",
+        "list_status": "ACTIVE",
+        "list_location": "East African Road, Kyambogo, Kampala Uganda.",
+        "list_dates": "11 Feb, 2025 - 10 Feb, 2027",
+        "detail_url": "https://eemis.mglsd.go.ug/companies/ALMALAKLASSYRECRUITMENTCONSULTLTD_4881624",
+        "logo": "comp_902_1659631679.jpg",
+        "detail": {
+          "start_date": "11 February 2025",
+          "expiry_date": "10 February 2027",
+          "status_badge": "ACTIVE"
+        }
+      }
+    },
+    {
+      "id": "ug-0045",
       "name": "M.MED RECRUITMENT AGENCY LIMITED",
       "name_norm": "m med recruitment agency limited",
       "status": "active",
@@ -1514,7 +1584,7 @@
       }
     },
     {
-      "id": "ug-0044",
+      "id": "ug-0046",
       "name": "SQUAD SECURITY GROUP LIMITED",
       "name_norm": "squad security group limited",
       "status": "active",
@@ -1549,7 +1619,7 @@
       }
     },
     {
-      "id": "ug-0045",
+      "id": "ug-0047",
       "name": "SMILE JOBS CONSULTANTS LTD",
       "name_norm": "smile jobs consultants ltd",
       "status": "active",
@@ -1584,7 +1654,7 @@
       }
     },
     {
-      "id": "ug-0046",
+      "id": "ug-0048",
       "name": "CAPACITY LABOUR AGENCY LTD",
       "name_norm": "capacity labour agency ltd",
       "status": "active",
@@ -1619,7 +1689,7 @@
       }
     },
     {
-      "id": "ug-0047",
+      "id": "ug-0049",
       "name": "PRESTIGE LINK LTD",
       "name_norm": "prestige link ltd",
       "status": "active",
@@ -1654,7 +1724,7 @@
       }
     },
     {
-      "id": "ug-0048",
+      "id": "ug-0050",
       "name": "RACLE JOB CONSULTANTS LTD",
       "name_norm": "racle job consultants ltd",
       "status": "active",
@@ -1689,7 +1759,7 @@
       }
     },
     {
-      "id": "ug-0049",
+      "id": "ug-0051",
       "name": "JABRAN INTERNATIONAL RECRUITMENT AGENCY LTD",
       "name_norm": "jabran international recruitment agency ltd",
       "status": "active",
@@ -1724,7 +1794,7 @@
       }
     },
     {
-      "id": "ug-0050",
+      "id": "ug-0052",
       "name": "LEAVEN HOLDINGS LTD",
       "name_norm": "leaven holdings ltd",
       "status": "active",
@@ -1759,7 +1829,7 @@
       }
     },
     {
-      "id": "ug-0051",
+      "id": "ug-0053",
       "name": "FAVOUR RECRUITMENT AGENCY LIMITED",
       "name_norm": "favour recruitment agency limited",
       "status": "active",
@@ -1794,7 +1864,7 @@
       }
     },
     {
-      "id": "ug-0052",
+      "id": "ug-0054",
       "name": "JIMMY LINES INTERNATIONAL SMC LTD",
       "name_norm": "jimmy lines international smc ltd",
       "status": "active",
@@ -1829,7 +1899,7 @@
       }
     },
     {
-      "id": "ug-0053",
+      "id": "ug-0055",
       "name": "REMATRA INTERNATIONAL SERVICES LTD",
       "name_norm": "rematra international services ltd",
       "status": "active",
@@ -1864,7 +1934,7 @@
       }
     },
     {
-      "id": "ug-0054",
+      "id": "ug-0056",
       "name": "MOTUS GURUS CONSULTANTS LIMITED",
       "name_norm": "motus gurus consultants limited",
       "status": "active",
@@ -1899,42 +1969,7 @@
       }
     },
     {
-      "id": "ug-0055",
-      "name": "GATE RECRUIT GLOBAL SOLUTIONS LTD",
-      "name_norm": "gate recruit global solutions ltd",
-      "status": "active",
-      "license_no": "E25100007",
-      "emails": [
-        "gateglobalsolutions@gmail.com"
-      ],
-      "phones": [
-        "+256702313062"
-      ],
-      "website": null,
-      "domains": [
-        "gmail.com"
-      ],
-      "address": "103158, Kampala, Uganda, Kampala, Uganda",
-      "valid_from": "2025-10-21",
-      "valid_to": "2027-10-20",
-      "type": "private",
-      "cac_verified": null,
-      "raw": {
-        "eemis_id": "481",
-        "list_status": "ACTIVE",
-        "list_location": "Plot 1688 Kaduyu Lane",
-        "list_dates": "21 Oct, 2025 - 20 Oct, 2027",
-        "detail_url": "https://eemis.mglsd.go.ug/companies/GATERECRUITGLOBALSOLUTIONSLTD_1388166",
-        "logo": "comp_481_1757057357.jpeg",
-        "detail": {
-          "start_date": "21 October 2025",
-          "expiry_date": "20 October 2027",
-          "status_badge": "ACTIVE"
-        }
-      }
-    },
-    {
-      "id": "ug-0056",
+      "id": "ug-0057",
       "name": "GAYA BAIRNS LTD",
       "name_norm": "gaya bairns ltd",
       "status": "active",
@@ -1969,7 +2004,7 @@
       }
     },
     {
-      "id": "ug-0057",
+      "id": "ug-0058",
       "name": "TERRYSOME INVESTMENTS LIMITED",
       "name_norm": "terrysome investments limited",
       "status": "active",
@@ -2004,7 +2039,7 @@
       }
     },
     {
-      "id": "ug-0058",
+      "id": "ug-0059",
       "name": "FOCUS EMPLOYMENT LINKAGES LIMITED",
       "name_norm": "focus employment linkages limited",
       "status": "active",
@@ -2039,7 +2074,7 @@
       }
     },
     {
-      "id": "ug-0059",
+      "id": "ug-0060",
       "name": "MOLDEN INTERNATIONAL LABOUR CONSULTANTS LTD",
       "name_norm": "molden international labour consultants ltd",
       "status": "active",
@@ -2074,7 +2109,7 @@
       }
     },
     {
-      "id": "ug-0060",
+      "id": "ug-0061",
       "name": "WORKFORCE LOGISTICS AND CONSULTANTS LTD",
       "name_norm": "workforce logistics and consultants ltd",
       "status": "active",
@@ -2109,7 +2144,7 @@
       }
     },
     {
-      "id": "ug-0061",
+      "id": "ug-0062",
       "name": "POTENTIAL RECRUITMENT LTD",
       "name_norm": "potential recruitment ltd",
       "status": "active",
@@ -2144,7 +2179,7 @@
       }
     },
     {
-      "id": "ug-0062",
+      "id": "ug-0063",
       "name": "KASTOP INTERNATIONAL LIMITED",
       "name_norm": "kastop international limited",
       "status": "active",
@@ -2179,7 +2214,7 @@
       }
     },
     {
-      "id": "ug-0063",
+      "id": "ug-0064",
       "name": "FILRA LIMITED",
       "name_norm": "filra limited",
       "status": "active",
@@ -2214,7 +2249,7 @@
       }
     },
     {
-      "id": "ug-0064",
+      "id": "ug-0065",
       "name": "BEST RECRUITMENT AGENCY LIMITED",
       "name_norm": "best recruitment agency limited",
       "status": "active",
@@ -2249,7 +2284,7 @@
       }
     },
     {
-      "id": "ug-0065",
+      "id": "ug-0066",
       "name": "HARAMAIN EMPLOYMENT CONSULTANT LIMITED",
       "name_norm": "haramain employment consultant limited",
       "status": "active",
@@ -2284,7 +2319,7 @@
       }
     },
     {
-      "id": "ug-0066",
+      "id": "ug-0067",
       "name": "BLS CONTEK AGENCY LTD",
       "name_norm": "bls contek agency ltd",
       "status": "active",
@@ -2319,7 +2354,7 @@
       }
     },
     {
-      "id": "ug-0067",
+      "id": "ug-0068",
       "name": "SUPREME MANPOWER LIMITED",
       "name_norm": "supreme manpower limited",
       "status": "active",
@@ -2354,7 +2389,7 @@
       }
     },
     {
-      "id": "ug-0068",
+      "id": "ug-0069",
       "name": "SKYZ LIMITED",
       "name_norm": "skyz limited",
       "status": "active",
@@ -2389,7 +2424,7 @@
       }
     },
     {
-      "id": "ug-0069",
+      "id": "ug-0070",
       "name": "SUCCESS JOBS CONSULTANTS LTD",
       "name_norm": "success jobs consultants ltd",
       "status": "active",
@@ -2424,7 +2459,7 @@
       }
     },
     {
-      "id": "ug-0070",
+      "id": "ug-0071",
       "name": "EBENEZER RECRUITMENT AGENCY LTD",
       "name_norm": "ebenezer recruitment agency ltd",
       "status": "active",
@@ -2459,7 +2494,7 @@
       }
     },
     {
-      "id": "ug-0071",
+      "id": "ug-0072",
       "name": "STAR FAVOUR UGANDA LTD",
       "name_norm": "star favour uganda ltd",
       "status": "active",
@@ -2494,7 +2529,7 @@
       }
     },
     {
-      "id": "ug-0072",
+      "id": "ug-0073",
       "name": "SOWICKS RECRUITMENT AGENCY LTD",
       "name_norm": "sowicks recruitment agency ltd",
       "status": "active",
@@ -2529,7 +2564,7 @@
       }
     },
     {
-      "id": "ug-0073",
+      "id": "ug-0074",
       "name": "ABSOLUTE CONNECTION INTERNATIONAL LTD",
       "name_norm": "absolute connection international ltd",
       "status": "active",
@@ -2564,7 +2599,7 @@
       }
     },
     {
-      "id": "ug-0074",
+      "id": "ug-0075",
       "name": "KEIRA SOLUTIONS LTD",
       "name_norm": "keira solutions ltd",
       "status": "active",
@@ -2599,7 +2634,7 @@
       }
     },
     {
-      "id": "ug-0075",
+      "id": "ug-0076",
       "name": "INFINITY STUFFING LIMITED",
       "name_norm": "infinity stuffing limited",
       "status": "active",
@@ -2634,7 +2669,7 @@
       }
     },
     {
-      "id": "ug-0076",
+      "id": "ug-0077",
       "name": "HIGHOPES INTERNATIONAL LINKAGES LTD",
       "name_norm": "highopes international linkages ltd",
       "status": "active",
@@ -2669,7 +2704,7 @@
       }
     },
     {
-      "id": "ug-0077",
+      "id": "ug-0078",
       "name": "ALFRANIFA AGENCY FOR RECRUITMENT AND CONSULTANCY LIMITED",
       "name_norm": "alfranifa agency for recruitment and consultancy limited",
       "status": "active",
@@ -2704,7 +2739,7 @@
       }
     },
     {
-      "id": "ug-0078",
+      "id": "ug-0079",
       "name": "UNIQUE RECRUITERS LIMITED",
       "name_norm": "unique recruiters limited",
       "status": "active",
@@ -2734,41 +2769,6 @@
         "detail": {
           "start_date": "19 May 2026",
           "expiry_date": "18 May 2028",
-          "status_badge": "ACTIVE"
-        }
-      }
-    },
-    {
-      "id": "ug-0079",
-      "name": "NEPTUNE JOBS LTD",
-      "name_norm": "neptune jobs ltd",
-      "status": "active",
-      "license_no": "E25060011",
-      "emails": [
-        "neptunejobs78@gmail.com"
-      ],
-      "phones": [
-        "+256752458431"
-      ],
-      "website": null,
-      "domains": [
-        "gmail.com"
-      ],
-      "address": "120995 KAMPALA, Kampala, Uganda",
-      "valid_from": "2025-06-25",
-      "valid_to": "2027-06-24",
-      "type": "private",
-      "cac_verified": null,
-      "raw": {
-        "eemis_id": "362",
-        "list_status": "ACTIVE",
-        "list_location": "NSIMBIZIWOME ZONE A",
-        "list_dates": "25 Jun, 2025 - 24 Jun, 2027",
-        "detail_url": "https://eemis.mglsd.go.ug/companies/NEPTUNEJOBSLTD_786264",
-        "logo": "comp_362_1741354334.jpg",
-        "detail": {
-          "start_date": "25 June 2025",
-          "expiry_date": "24 June 2027",
           "status_badge": "ACTIVE"
         }
       }

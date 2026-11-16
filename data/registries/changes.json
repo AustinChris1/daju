@@ -1,6 +1,57 @@
 {
   "runs": [
     {
+      "date": "2026-11-16",
+      "base": "HEAD",
+      "countries": [
+        {
+          "country": "UG",
+          "as_of_before": "2026-11-09",
+          "as_of_after": "2026-11-16",
+          "count_before": 173,
+          "count_after": 173,
+          "added_count": 2,
+          "removed_count": 2,
+          "status_change_count": 0,
+          "contact_change_count": 0,
+          "added": [
+            {
+              "id": "ug-0034",
+              "name": "PIC DIVERSE OPPORTUNITIES LTD",
+              "status": "active",
+              "license_no": "E25030004",
+              "valid_to": "2027-03-05"
+            },
+            {
+              "id": "ug-0044",
+              "name": "ALMALAK LASSY RECRUITMENT CONSULT LTD",
+              "status": "active",
+              "license_no": "E25020002",
+              "valid_to": "2027-02-10"
+            }
+          ],
+          "removed": [
+            {
+              "id": "ug-0055",
+              "name": "GATE RECRUIT GLOBAL SOLUTIONS LTD",
+              "status": "active",
+              "license_no": "E25100007",
+              "valid_to": "2027-10-20"
+            },
+            {
+              "id": "ug-0079",
+              "name": "NEPTUNE JOBS LTD",
+              "status": "active",
+              "license_no": "E25060011",
+              "valid_to": "2027-06-24"
+            }
+          ],
+          "status_changes": [],
+          "contact_changes": []
+        }
+      ]
+    },
+    {
       "date": "2026-11-09",
       "base": "HEAD",
       "countries": [
