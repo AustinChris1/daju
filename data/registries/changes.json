@@ -1,6 +1,106 @@
 {
   "runs": [
     {
+      "date": "2026-11-23",
+      "base": "HEAD",
+      "countries": [
+        {
+          "country": "UG",
+          "as_of_before": "2026-11-16",
+          "as_of_after": "2026-11-23",
+          "count_before": 173,
+          "count_after": 170,
+          "added_count": 4,
+          "removed_count": 7,
+          "status_change_count": 0,
+          "contact_change_count": 0,
+          "added": [
+            {
+              "id": "ug-0013",
+              "name": "APCON SECURITY SERVICES LIMITED",
+              "status": "active",
+              "license_no": "E24080024",
+              "valid_to": "2027-01-23"
+            },
+            {
+              "id": "ug-0020",
+              "name": "AIR BLOW INTERNATIONAL LTD",
+              "status": "active",
+              "license_no": "E24110002",
+              "valid_to": "2027-02-17"
+            },
+            {
+              "id": "ug-0021",
+              "name": "SALEM INTERNATIONAL LIMITED",
+              "status": "active",
+              "license_no": "E24090015",
+              "valid_to": "2027-02-17"
+            },
+            {
+              "id": "ug-0090",
+              "name": "SUPREME LINK LIMITED",
+              "status": "active",
+              "license_no": "E24060014",
+              "valid_to": "2027-01-31"
+            }
+          ],
+          "removed": [
+            {
+              "id": "ug-0019",
+              "name": "BLACK DIAMOND RECRUITMENT LIMITED",
+              "status": "active",
+              "license_no": "E24110023",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0025",
+              "name": "BABCOOK AND BELLWAY INVESTMENT LTD",
+              "status": "active",
+              "license_no": "E24110012",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0039",
+              "name": "LINFORD CONSULTANTS LTD",
+              "status": "active",
+              "license_no": "E24110014",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0051",
+              "name": "JABRAN INTERNATIONAL RECRUITMENT AGENCY LTD",
+              "status": "active",
+              "license_no": "E24110024",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0070",
+              "name": "SUCCESS JOBS CONSULTANTS LTD",
+              "status": "active",
+              "license_no": "E24110019",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0092",
+              "name": "VAXIN KT GROUP LIMITED",
+              "status": "active",
+              "license_no": "E24110021",
+              "valid_to": "2026-11-17"
+            },
+            {
+              "id": "ug-0157",
+              "name": "RANGERS SECURITY LTD",
+              "status": "active",
+              "license_no": "E24110022",
+              "valid_to": "2026-11-17"
+            }
+          ],
+          "status_changes": [],
+          "contact_changes": []
+        }
+      ]
+    },
+    {
       "date": "2026-11-16",
       "base": "HEAD",
       "countries": [
