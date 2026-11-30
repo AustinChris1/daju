@@ -1,6 +1,43 @@
 {
   "runs": [
     {
+      "date": "2026-11-30",
+      "base": "HEAD",
+      "countries": [
+        {
+          "country": "UG",
+          "as_of_before": "2026-11-23",
+          "as_of_after": "2026-11-30",
+          "count_before": 170,
+          "count_after": 170,
+          "added_count": 1,
+          "removed_count": 1,
+          "status_change_count": 0,
+          "contact_change_count": 0,
+          "added": [
+            {
+              "id": "ug-0141",
+              "name": "ROKAS RECRUITMENT SERVICES LTD",
+              "status": "active",
+              "license_no": "E25020010",
+              "valid_to": "2027-02-23"
+            }
+          ],
+          "removed": [
+            {
+              "id": "ug-0125",
+              "name": "SHUKRAN HABIB CONSULTANTS LTD",
+              "status": "active",
+              "license_no": "E24110030",
+              "valid_to": "2026-11-24"
+            }
+          ],
+          "status_changes": [],
+          "contact_changes": []
+        }
+      ]
+    },
+    {
       "date": "2026-11-23",
       "base": "HEAD",
       "countries": [

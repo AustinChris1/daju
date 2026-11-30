@@ -5,7 +5,7 @@
     "url": "https://eemis.mglsd.go.ug/companies",
     "method": "api"
   },
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "count": 170,
   "entries": [
     {
@@ -4350,41 +4350,6 @@
     },
     {
       "id": "ug-0125",
-      "name": "SHUKRAN HABIB CONSULTANTS LTD",
-      "name_norm": "shukran habib consultants ltd",
-      "status": "active",
-      "license_no": "E24110030",
-      "emails": [
-        "shukranhabibconsultants@gmail.com"
-      ],
-      "phones": [
-        "+256702000206"
-      ],
-      "website": null,
-      "domains": [
-        "gmail.com"
-      ],
-      "address": "P.O.BOX 146098, KAMPALA, Wakiso, Uganda",
-      "valid_from": "2024-11-25",
-      "valid_to": "2026-11-24",
-      "type": "private",
-      "cac_verified": null,
-      "raw": {
-        "eemis_id": "176",
-        "list_status": "ACTIVE",
-        "list_location": "LWEZA, ENTEBBE ROAD, OPPOSITE NWSC OFFICES",
-        "list_dates": "25 Nov, 2024 - 24 Nov, 2026",
-        "detail_url": "https://eemis.mglsd.go.ug/companies/SHUKRANHABIBCONSULTANTSLTD_185856",
-        "logo": "comp_176_1599640447.jpg",
-        "detail": {
-          "start_date": "25 November 2024",
-          "expiry_date": "24 November 2026",
-          "status_badge": "ACTIVE"
-        }
-      }
-    },
-    {
-      "id": "ug-0126",
       "name": "PROSPECTS INTERNATIONAL LTD",
       "name_norm": "prospects international ltd",
       "status": "active",
@@ -4419,7 +4384,7 @@
       }
     },
     {
-      "id": "ug-0127",
+      "id": "ug-0126",
       "name": "JERICHO INTERNATIONAL UGANDA SMC LIMITED",
       "name_norm": "jericho international uganda smc limited",
       "status": "active",
@@ -4454,7 +4419,7 @@
       }
     },
     {
-      "id": "ug-0128",
+      "id": "ug-0127",
       "name": "ENJAAZI LIMITED",
       "name_norm": "enjaazi limited",
       "status": "active",
@@ -4489,7 +4454,7 @@
       }
     },
     {
-      "id": "ug-0129",
+      "id": "ug-0128",
       "name": "PROVIO INTERNATIONAL LTD",
       "name_norm": "provio international ltd",
       "status": "active",
@@ -4524,7 +4489,7 @@
       }
     },
     {
-      "id": "ug-0130",
+      "id": "ug-0129",
       "name": "PLATINUM PROJECTS LTD",
       "name_norm": "platinum projects ltd",
       "status": "active",
@@ -4559,7 +4524,7 @@
       }
     },
     {
-      "id": "ug-0131",
+      "id": "ug-0130",
       "name": "ATLAS IMPEX LTD",
       "name_norm": "atlas impex ltd",
       "status": "active",
@@ -4594,7 +4559,7 @@
       }
     },
     {
-      "id": "ug-0132",
+      "id": "ug-0131",
       "name": "ALKAREB LIMITED",
       "name_norm": "alkareb limited",
       "status": "active",
@@ -4629,7 +4594,7 @@
       }
     },
     {
-      "id": "ug-0133",
+      "id": "ug-0132",
       "name": "KAZI MASTERS LTD",
       "name_norm": "kazi masters ltd",
       "status": "active",
@@ -4664,7 +4629,7 @@
       }
     },
     {
-      "id": "ug-0134",
+      "id": "ug-0133",
       "name": "TOP NOTCH RECRUITMENT SERVICES UGANDA LIMITED",
       "name_norm": "top notch recruitment services uganda limited",
       "status": "active",
@@ -4699,7 +4664,7 @@
       }
     },
     {
-      "id": "ug-0135",
+      "id": "ug-0134",
       "name": "KAMWE RECRUITMENT AGENCY LTD",
       "name_norm": "kamwe recruitment agency ltd",
       "status": "active",
@@ -4734,7 +4699,7 @@
       }
     },
     {
-      "id": "ug-0136",
+      "id": "ug-0135",
       "name": "VERDANT PASTURES AGENCY U LTD ....",
       "name_norm": "verdant pastures agency u ltd",
       "status": "active",
@@ -4769,7 +4734,7 @@
       }
     },
     {
-      "id": "ug-0137",
+      "id": "ug-0136",
       "name": "SAVIOURS INTERNATIONAL AGENCY LIMITED",
       "name_norm": "saviours international agency limited",
       "status": "active",
@@ -4804,7 +4769,7 @@
       }
     },
     {
-      "id": "ug-0138",
+      "id": "ug-0137",
       "name": "ALSALAM LOGISTICS & CONSULTANCY LIMITED",
       "name_norm": "alsalam logistics and consultancy limited",
       "status": "active",
@@ -4839,7 +4804,7 @@
       }
     },
     {
-      "id": "ug-0139",
+      "id": "ug-0138",
       "name": "TRIPLE WORLD GROUP LIMITED",
       "name_norm": "triple world group limited",
       "status": "active",
@@ -4874,7 +4839,7 @@
       }
     },
     {
-      "id": "ug-0140",
+      "id": "ug-0139",
       "name": "HEBRA INTERNATIONAL LIMITED",
       "name_norm": "hebra international limited",
       "status": "active",
@@ -4909,7 +4874,7 @@
       }
     },
     {
-      "id": "ug-0141",
+      "id": "ug-0140",
       "name": "JARO HOLDINGS INTERNATIONAL LIMITED",
       "name_norm": "jaro holdings international limited",
       "status": "active",
@@ -4939,6 +4904,41 @@
         "detail": {
           "start_date": "25 June 2025",
           "expiry_date": "24 June 2027",
+          "status_badge": "ACTIVE"
+        }
+      }
+    },
+    {
+      "id": "ug-0141",
+      "name": "ROKAS RECRUITMENT SERVICES LTD",
+      "name_norm": "rokas recruitment services ltd",
+      "status": "active",
+      "license_no": "E25020010",
+      "emails": [
+        "rokasrecruitmentservices@gmail.com"
+      ],
+      "phones": [
+        "+256785948377"
+      ],
+      "website": null,
+      "domains": [
+        "gmail.com"
+      ],
+      "address": "P.O BOX 27878, KAMPALA, Kampala, Uganda",
+      "valid_from": "2025-02-24",
+      "valid_to": "2027-02-23",
+      "type": "private",
+      "cac_verified": null,
+      "raw": {
+        "eemis_id": "99",
+        "list_status": "ACTIVE",
+        "list_location": "MAKINDYE LUKULI ROAD",
+        "list_dates": "24 Feb, 2025 - 23 Feb, 2027",
+        "detail_url": "https://eemis.mglsd.go.ug/companies/ROKASRECRUITMENTSERVICESLTD_58806",
+        "logo": "comp_99_1658253071.jpg",
+        "detail": {
+          "start_date": "24 February 2025",
+          "expiry_date": "23 February 2027",
           "status_badge": "ACTIVE"
         }
       }
