@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-14",
-  "generated_at": "2026-12-14T18:14:08.988Z",
+  "generated": "2026-12-21",
+  "generated_at": "2026-12-21T09:56:32.482Z",
   "schema": "registry snapshot index v1",
   "countries": [
     {
       "country": "NG",
       "source": "NELEX, Federal Ministry of Labour and Employment",
       "source_url": "https://nelex.gov.ng/registered-private-employment-agencies",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "count": 1264,
       "method": "html-pagination",
       "notes": "Public list of registered private employment agencies (80 pages). Publishes name, email and a CAC-verified flag; no licence numbers, expiry dates or phone numbers. All listed entries are shown as active by the site.",
@@ -57,23 +57,23 @@
       "country": "UG",
       "source": "EEMIS, Ministry of Gender, Labour and Social Development",
       "source_url": "https://eemis.mglsd.go.ug/companies",
-      "as_of": "2026-12-14",
-      "count": 141,
+      "as_of": "2026-12-21",
+      "count": 140,
       "method": "api",
       "notes": "Run on 2026-12-07 failed: fetch failed. Previous snapshot (as_of 2026-11-30, 170 entries) kept on disk. Licensed external recruitment companies only; the register lists currently licensed firms, so companies whose licences were revoked in April 2026 do not appear. Holds phone, email, address and licence validity dates.",
       "ok": true,
       "run_notes": [
-        "status counts: {\"active\":141}; 0 entries have a licence expiry date already in the past despite ACTIVE badge",
+        "status counts: {\"active\":140}; 0 entries have a licence expiry date already in the past despite ACTIVE badge",
         "EEMIS public listing only exposes ACTIVE companies; there is no public list of suspended or expired licences. Licence no, dates, address, phone and email come from each company detail page."
       ],
-      "duration_s": 105,
+      "duration_s": 87,
       "file": "data/registries/ug.json"
     },
     {
       "country": "GH",
       "source": "GLMIS, Ministry of Employment and Labour Relations",
       "source_url": "https://www.glmis.gov.gh/employmentagencies",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-21",
       "count": 0,
       "method": "html-pagination",
       "notes": "Directory of employment agencies (government and private) with email and location. Carries no licence status; the Ministry announced a licensed-agency list on 8 September 2026 and this snapshot should be replaced by it when published.",
@@ -110,6 +110,8 @@
         "page 30 returned no cards (HTTP 200)",
         "page 31 returned no cards (HTTP 200)",
         "page 32 returned no cards (HTTP 200)",
+        "page 33 returned no cards (HTTP 200)",
+        "page 34 returned no cards (HTTP 200)",
         "status counts (derived from licence end date, GLMIS shows no explicit status): {}; types: {}",
         "GLMIS has no licence number field; \"Location\" is usually a Ghana digital address (e.g. GD-211-0600). Government entries are public labour offices, not recruiters."
       ],
